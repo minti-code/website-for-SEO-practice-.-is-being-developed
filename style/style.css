@@ -1,0 +1,16 @@
+
+
+.myStyleImg{
+  height: 500px; /* или любой нужный размер */
+  width: 100%;
+  object-fit: cover; /
+}
+
+.imgBack{
+  background-image: url(../img/glav.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.black{
+  background-color: black;
+}
